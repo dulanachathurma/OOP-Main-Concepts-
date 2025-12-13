@@ -26,14 +26,14 @@ Ideal for **university students**, **beginners**, and **OOP revision**.
 ---
 
 ## 🛠 Technologies Used
-Java
+Java ,
 Object-Oriented Programming (OOP)
 
 ---
 
 ## ✍️ Author
-Dulana Chathurma
-BSc (Hons) Software Engineering
+Dulana Chathurma,
+BSc. (Hon's) Software Engineering,
 University of Kelaniya
 
 ---
