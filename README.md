@@ -8,89 +8,32 @@ Ideal for **university students**, **beginners**, and **OOP revision**.
 ---
 
 ## 📌 Top 4 OOP Concepts
-
-1. Abstraction  
-2. Encapsulation  
+  
+1. Encapsulation
+2. Abstraction 
 3. Inheritance  
 4. Polymorphism  
 
 ---
 
-## 1️⃣ Abstraction
+## 📌 Top 4 OOP Concepts
 
-### What is Abstraction?
-Abstraction means **hiding implementation details** and showing **only essential features**.
+1. Encapsulation – Wrapping data and methods together in a single unit (class) and restricting direct access to some components.
+2. Abstraction – Hiding complex implementation details and showing only the necessary features to the user.
+3. Inheritance – Allowing one class to acquire the properties and behaviors of another class.
+4. Polymorphism – The ability of a single method, object, or operator to behave differently in different contexts.
 
-👉 Focuses on **what an object does**, not **how it works internally**.
+---
 
-### Java Example
-```java
-abstract class Vehicle {
-    abstract void start();
-}
-
-class Car extends Vehicle {
-    @Override
-    void start() {
-        System.out.println("Car starts with a key");
-    }
-}
-
-public class Main {
-    public static void main(String[] args) {
-        Vehicle v = new Car();
-        v.start();
-    }
-}
-
-## 2️⃣ Encapsulation
-
-class Person {
-    private String name;
-
-    public String getName() {
-        return name;
-    }
-
-    public void setName(String name) {
-        this.name = name;
-    }
-}
-
-## 3️⃣ Inheritance
-
-class Animal {
-    void eat() {
-        System.out.println("Animal is eating");
-    }
-}
-
-class Dog extends Animal {
-    void bark() {
-        System.out.println("Dog is barking");
-    }
-}
-
-## 4️⃣ Polymorphism
-
-class Animal {
-    void sound() {
-        System.out.println("Animal makes sound");
-    }
-}
-
-class Cat extends Animal {
-    void sound() {
-        System.out.println("Cat meows");
-    }
-}
-
-🛠 Technologies Used
+## 🛠 Technologies Used
 Java
 Object-Oriented Programming (OOP)
 
-✍️ Author
+---
+
+## ✍️ Author
 Dulana Chathurma
 BSc (Hons) Software Engineering
 University of Kelaniya
 
+---
